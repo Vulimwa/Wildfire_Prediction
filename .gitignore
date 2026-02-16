@@ -40,5 +40,5 @@ submission.csv
 # Logs
 *.log
 
-# Ignore sample_submission.csv if not needed
+# Ignore sample_submission.csv
 data/sample_submission.csv
